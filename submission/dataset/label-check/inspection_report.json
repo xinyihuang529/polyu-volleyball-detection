@@ -1,0 +1,22 @@
+{
+    "train": {
+        "images": 521,
+        "labels": 521,
+        "valid_pairs": 521,
+        "bounding_boxes": 519,
+        "empty_labels": 2
+    },
+    "valid": {
+        "images": 27,
+        "labels": 27,
+        "valid_pairs": 27,
+        "bounding_boxes": 27,
+        "empty_labels": 0
+    },
+    "sample_images_saved": 10,
+    "random_seed": 42,
+    "error_count": 0,
+    "errors": [],
+    "manual_review": "Pending",
+    "video_overlap_check": "Pending"
+}

@@ -1,0 +1,16 @@
+.conda/
+.yolo/
+.cache/
+__pycache__/
+data/
+models/
+outputs/
+dist/
+*.part
+.env
+
+# Local development files
+runs/
+.DS_Store
+.vscode/
+*.bak

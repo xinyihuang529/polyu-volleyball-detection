@@ -1,0 +1,2 @@
+epoch,time,train/box_loss,train/cls_loss,train/dfl_loss,lr/pg0,lr/pg1,lr/pg2
+1,55.6689,3.43426,17.4559,0.94226,0.002,0.002,0.002

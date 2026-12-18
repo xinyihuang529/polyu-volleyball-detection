@@ -1,0 +1,17 @@
+{
+  "model": "outputs/volleyball-train-2/weights/last.pt",
+  "source": "data/validation/volleyball/volleyball-720p.mp4",
+  "target": "volleyball",
+  "device": "cpu",
+  "confidence_threshold": 0.25,
+  "image_size": 640,
+  "volleyball_class_ids": [
+    0
+  ],
+  "frames_or_images": 387,
+  "volleyball_detections": 140,
+  "elapsed_seconds": 10.211,
+  "mean_inference_ms": 22.13,
+  "output_directory": "outputs/volleyball-validation",
+  "note": "Video counts are per-frame detections, not unique objects. Confidence is not accuracy."
+}
